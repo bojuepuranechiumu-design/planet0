@@ -61,7 +61,7 @@ if (comicViewer) {
 
         const number = String(currentPage).padStart(2, "0");
 
-        comicImage.src = prefix + number + ".png";
+        comicImage.src = prefix + number + ".PNG";
         comicImage.alt = "漫画" + currentPage + "ページ目";
 
         pageNumber.textContent = currentPage + " / " + totalPages;
